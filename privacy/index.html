@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PocketPad プライバシーポリシー</title>
+    <meta name="description" content="PocketPadのプライバシーポリシー。" />
+    <style>
+:root {
+  --bg: #f7f8fc;
+  --ink: #17204a;
+  --blue: #3b55e0;
+  --blue-light: #eef1ff;
+  --muted: #5b6283;
+  --line: #e1e4f0;
+  --sans: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  font-size: 15px; line-height: 1.8; -webkit-font-smoothing: antialiased;
+}
+header { border-bottom: 1px solid var(--line); background: #fff; }
+header a {
+  display: block; max-width: 760px; margin: 0 auto; padding: 16px 20px;
+  font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none;
+}
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+h1 { font-size: 28px; font-weight: 800; line-height: 1.45; margin: 0 0 8px; }
+h2 { font-size: 18px; font-weight: 700; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 15px; font-weight: 700; margin: 20px 0 4px; }
+p, li { margin: 0 0 10px; }
+ul, ol { padding-left: 1.4em; }
+a { color: var(--blue); text-underline-offset: 3px; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; background: var(--blue-light); padding: .1em .35em; border-radius: 4px; }
+.lead { color: var(--muted); }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
+.note { font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; font-size: 14px; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--blue-light); font-weight: 700; }
+footer { max-width: 760px; margin: 0 auto; padding: 20px 20px 40px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+footer a { margin-right: 18px; }
+    </style>
+  </head>
+  <body>
+    <header><a href="../">PocketPad</a></header>
+    <main>
+      <h1>プライバシーポリシー</h1>
+      <p class="lead">制定日：2026年12月4日</p>
+      <p>
+        iPhone・iPad・Macアプリ「PocketPad」（以下「本アプリ」）は、Kazutaka Nakamura（以下「開発者」）が個人で提供しています。このページでは、本アプリでの情報の扱いを説明します。
+      </p>
+
+      <div class="card">
+        <p><strong>要点</strong></p>
+        <ul>
+          <li>本アプリは開発者のサーバーを持たず、ログインやアカウントもありません。開発者があなたの情報を受け取ることはありません。</li>
+          <li>入力した文章は、同じネットワークの中で、あなたが登録したMacへ暗号化して送るだけです。</li>
+          <li>AIによる整形は、iPhone・iPadの中（Apple Intelligenceのオンデバイスモデル）だけで行います。</li>
+          <li>広告、アクセス解析、トラッキングは行いません。</li>
+        </ul>
+      </div>
+
+      <h2>1. 開発者が取得する情報</h2>
+      <p>本アプリを使うことで、開発者があなたの個人情報や入力した内容を取得することはありません。本アプリには、広告、アクセス解析、クラッシュ収集などの外部サービスは入っていません。</p>
+
+      <h2>2. 入力した文章</h2>
+      <ul>
+        <li>入力した文章は、送信したときに、あなたが登録したMacへTLS 1.3で暗号化して送ります。通信は同じネットワークの中だけで、インターネットを経由しません。</li>
+        <li>iPhone・iPadには、送信した文章の履歴を最大50件保存します。履歴は端末のデータ保護を付けて保存し、iCloudバックアップには含めません。設定で履歴を無効にできます。</li>
+        <li>MacもiPhone・iPadも、文章の本文をログに残しません。</li>
+      </ul>
+
+      <h2>3. AIによる整形と書き換え</h2>
+      <p>整形と書き換えは、iPhone・iPadのApple Intelligence（オンデバイスモデル）で行います。文章や、そのために使うMacの情報を、外部のサービスに送ることはありません。</p>
+
+      <h2>4. Macから iPhone・iPad に送る情報</h2>
+      <ul>
+        <li><strong>前面のアプリの名前</strong>：整形の形式を選ぶために送ります。</li>
+        <li><strong>選択している文章</strong>：「選択範囲を書き換える」を使ったときだけ送ります。iPhone・iPadのメモリの上でだけ扱い、保存しません。</li>
+        <li><strong>画面の文字</strong>：「画面の状況を添える」をオンにしたとき（既定はオフ）だけ、Macの画面を文字にして末尾4,000文字までを送ります。画像は送らず、どこにも保存しません。この機能を使うときは、Macで「画面収録」の許可を求めます。</li>
+      </ul>
+      <p>いずれも同じネットワークの中だけで送り、それより外には出ません。</p>
+
+      <h2>5. AIエージェントの確認待ち通知</h2>
+      <p>
+        iPhone・iPadがMacにつながっている間は、確認待ちの通知を同じネットワークの中で送ります。iCloudでの通知をオンにした場合に限り、つながっていない間の通知を、あなた自身のiCloudのプライベート領域（Appleのサーバー）を経由して届けます。開発者はこの領域を見られません。通知の本文は、Macの設定で含めるようにしたときだけ保存します。返答した通知はすぐに、ほかの通知も1時間を過ぎたものから削除します。
+      </p>
+
+      <h2>6. 端末の登録と接続の記録</h2>
+      <ul>
+        <li>ペアリングに使う鍵と証明書は、各端末のキーチェーンに「この端末のみ」として保存し、ほかの端末に同期しません。</li>
+        <li>Macには、登録した端末の一覧と、接続の記録（いつ、どの端末がつないだか）を保存します。入力した内容は記録しません。</li>
+      </ul>
+
+      <h2>7. カメラ・ローカルネットワーク・通知の許可</h2>
+      <ul>
+        <li><strong>カメラ</strong>：MacのQRコードを読み取るときだけ使います。映像は保存も送信もしません。</li>
+        <li><strong>ローカルネットワーク</strong>：同じネットワークのMacを探して接続するために使います。</li>
+        <li><strong>通知</strong>：AIエージェントの確認待ちを知らせるときに使います。</li>
+      </ul>
+
+      <h2>8. 購入</h2>
+      <p>購入はAppleのApp Storeが処理します。開発者は、クレジットカードなどの支払い情報や、Apple Accountの情報を受け取りません。</p>
+
+      <h2>9. お問い合わせ</h2>
+      <p>
+        お問い合わせはGitHubのIssuesで受け付けます。書き込んだ内容はGitHub上で公開され、GitHub, Inc.のサービスに保存されます。個人情報は書き込まないでください。セキュリティ上の問題は、GitHubの非公開の報告フォームで受け付けます。
+      </p>
+      <p>お問い合わせ先は<a href="../#contact">サポートのページ</a>にあります。</p>
+
+      <h2>10. このポリシーの変更</h2>
+      <p>このポリシーを変更するときは、このページでお知らせします。</p>
+    </main>
+    <footer>
+      <a href="../">サポート</a>
+      <a href="../privacy/">プライバシーポリシー</a>
+      <a href="../security/">セキュリティ</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（Apple標準EULA）</a>
+    </footer>
+  </body>
+</html>
