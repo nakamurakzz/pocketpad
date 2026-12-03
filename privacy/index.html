@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PocketPad プライバシーポリシー</title>
-    <meta name="description" content="PocketPadのプライバシーポリシー。" />
+    <title>KoePad プライバシーポリシー</title>
+    <meta name="description" content="KoePadのプライバシーポリシー。" />
     <style>
 :root {
   --bg: #f7f8fc;
@@ -45,12 +45,12 @@ footer a { margin-right: 18px; }
     </style>
   </head>
   <body>
-    <header><a href="../">PocketPad</a></header>
+    <header><a href="../">KoePad</a></header>
     <main>
       <h1>プライバシーポリシー</h1>
       <p class="lead">制定日：2026年12月4日</p>
       <p>
-        iPhone・iPad・Macアプリ「PocketPad」（以下「本アプリ」）は、Kazutaka Nakamura（以下「開発者」）が個人で提供しています。このページでは、本アプリでの情報の扱いを説明します。
+        iPhone・iPad・Macアプリ「KoePad」（以下「本アプリ」）は、Kazutaka Nakamura（以下「開発者」）が個人で提供しています。このページでは、本アプリでの情報の扱いを説明します。
       </p>
 
       <div class="card">
@@ -58,6 +58,7 @@ footer a { margin-right: 18px; }
         <ul>
           <li>本アプリは開発者のサーバーを持たず、ログインやアカウントもありません。開発者があなたの情報を受け取ることはありません。</li>
           <li>入力した文章は、同じネットワークの中で、あなたが登録したMacへ暗号化して送るだけです。</li>
+          <li>声は、iPhone・iPadの中で文字にするだけです。音声は保存も送信もしません。</li>
           <li>AIによる整形は、iPhone・iPadの中（Apple Intelligenceのオンデバイスモデル）だけで行います。</li>
           <li>広告、アクセス解析、トラッキングは行いません。</li>
         </ul>
@@ -73,10 +74,12 @@ footer a { margin-right: 18px; }
         <li>MacもiPhone・iPadも、文章の本文をログに残しません。</li>
       </ul>
 
-      <h2>3. AIによる整形と書き換え</h2>
+      <h2>3. 音声入力</h2>
+      <p>入力画面では、マイクの音声をiPhone・iPadの音声認識（端末の中で動くもの）で文字にします。音声は録音として保存せず、開発者やMacを含め、どこにも送りません。Macに届くのは、あなたが送信した文章だけです。設定で、入力画面を開いたときに音声入力を始めないようにできます。</p>
+      <h2>4. AIによる整形と書き換え</h2>
       <p>整形と書き換えは、iPhone・iPadのApple Intelligence（オンデバイスモデル）で行います。文章や、そのために使うMacの情報を、外部のサービスに送ることはありません。</p>
 
-      <h2>4. Macから iPhone・iPad に送る情報</h2>
+      <h2>5. Macから iPhone・iPad に送る情報</h2>
       <ul>
         <li><strong>前面のアプリの名前</strong>：整形の形式を選ぶために送ります。</li>
         <li><strong>選択している文章</strong>：「選択範囲を書き換える」を使ったときだけ送ります。iPhone・iPadのメモリの上でだけ扱い、保存しません。</li>
@@ -84,34 +87,35 @@ footer a { margin-right: 18px; }
       </ul>
       <p>いずれも同じネットワークの中だけで送り、それより外には出ません。</p>
 
-      <h2>5. AIエージェントの確認待ち通知</h2>
+      <h2>6. AIエージェントの確認待ち通知</h2>
       <p>
         iPhone・iPadがMacにつながっている間は、確認待ちの通知を同じネットワークの中で送ります。iCloudでの通知をオンにした場合に限り、つながっていない間の通知を、あなた自身のiCloudのプライベート領域（Appleのサーバー）を経由して届けます。開発者はこの領域を見られません。通知の本文は、Macの設定で含めるようにしたときだけ保存します。返答した通知はすぐに、ほかの通知も1時間を過ぎたものから削除します。
       </p>
 
-      <h2>6. 端末の登録と接続の記録</h2>
+      <h2>7. 端末の登録と接続の記録</h2>
       <ul>
         <li>ペアリングに使う鍵と証明書は、各端末のキーチェーンに「この端末のみ」として保存し、ほかの端末に同期しません。</li>
         <li>Macには、登録した端末の一覧と、接続の記録（いつ、どの端末がつないだか）を保存します。入力した内容は記録しません。</li>
       </ul>
 
-      <h2>7. カメラ・ローカルネットワーク・通知の許可</h2>
+      <h2>8. マイク・カメラ・ローカルネットワーク・通知の許可</h2>
       <ul>
+        <li><strong>マイク</strong>：音声入力のときだけ使います。音声は端末の中で文字にし、保存も送信もしません。</li>
         <li><strong>カメラ</strong>：MacのQRコードを読み取るときだけ使います。映像は保存も送信もしません。</li>
         <li><strong>ローカルネットワーク</strong>：同じネットワークのMacを探して接続するために使います。</li>
         <li><strong>通知</strong>：AIエージェントの確認待ちを知らせるときに使います。</li>
       </ul>
 
-      <h2>8. 購入</h2>
+      <h2>9. 購入</h2>
       <p>購入はAppleのApp Storeが処理します。開発者は、クレジットカードなどの支払い情報や、Apple Accountの情報を受け取りません。</p>
 
-      <h2>9. お問い合わせ</h2>
+      <h2>10. お問い合わせ</h2>
       <p>
         お問い合わせはGitHubのIssuesで受け付けます。書き込んだ内容はGitHub上で公開され、GitHub, Inc.のサービスに保存されます。個人情報は書き込まないでください。セキュリティ上の問題は、GitHubの非公開の報告フォームで受け付けます。
       </p>
       <p>お問い合わせ先は<a href="../#contact">サポートのページ</a>にあります。</p>
 
-      <h2>10. このポリシーの変更</h2>
+      <h2>11. このポリシーの変更</h2>
       <p>このポリシーを変更するときは、このページでお知らせします。</p>
     </main>
     <footer>
